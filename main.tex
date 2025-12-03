@@ -1,0 +1,80 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage{polski}
+\usepackage[utf8x]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage[a4paper,
+            inner=3cm,
+            outer=1cm,
+            top=1cm,
+            bottom=1.6cm]{geometry}
+\usepackage{multicol}
+\usepackage{enumitem}
+\linespread{1}
+
+\makeatletter
+\def\maketitle{%
+  \begin{titlepage}
+    \centering
+    \vspace*{\fill}
+    {\Huge\bfseries \@title \par}
+    \vspace{1.5cm}
+    {\Large \@author \par}
+    \vspace{1cm}
+    {\large \@date \par}
+    \vspace*{\fill}
+  \end{titlepage}
+}
+\makeatother
+
+\title{Koty, ich historia i zachowania}
+\author{Maria Grzesiak}
+\date{1.12.2025}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    citecolor=black
+}
+
+
+\usepackage{multicol}
+
+\linespread{1}
+\usepackage{enumitem}
+
+\begin{document}
+
+\maketitle
+
+\chapter*{Streszczenie}
+\addcontentsline{toc}{chapter}{Streszczenie}
+    Koty to jedne z najbardziej popularnych zwierzaków domowych. Nie bez powodu połowa społeczeństwa decyduje się na przygarnięcie tych futrzastych pociech. W tym artykule znajdziesz informacje na temat udomowienia kotów, ich podstawowych zachowań oraz porady odnośnie zdrowia i opieki nad kotem.
+
+
+\tableofcontents
+
+
+\chapter{Pierwsze udomowione koty}
+\input{rozdzial1.tex}
+
+\chapter{Zachowania kotów}
+\input{rozdzial2.tex}
+
+\chapter{Zdrowie i żywienie kota}
+\input{rozdzial3.tex}
+
+\newpage
+\input{bibliografia.tex}
+
+\chapter*{Wnioski}
+\addcontentsline{toc}{chapter}{Wnioski}
+\input{wnioski.tex}
+
+\end{document}
+

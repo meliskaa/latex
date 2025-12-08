@@ -7,6 +7,7 @@
 \usepackage{graphicx}
 \usepackage{hyperref}
 \usepackage{url}
+\usepackage{fancyhdr}
 \usepackage[a4paper,
             inner=3cm,
             outer=1cm,
@@ -29,6 +30,22 @@
     \vspace*{\fill}
   \end{titlepage}
 }
+
+\makeatother
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headheight}{25pt}
+\fancyhead[RO,LE]{\textbf{Maria Grzesiak}}
+\fancyhead[LO,RE]{\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\thepage}
+}
+
+\makeatletter
+\patchcmd{\chapter}{\thispagestyle{plain}}{\thispagestyle{fancy}}{}{}
 \makeatother
 
 \title{Koty, ich historia i zachowania}
@@ -42,9 +59,6 @@
     citecolor=black
 }
 
-
-\usepackage{multicol}
-
 \linespread{1}
 \usepackage{enumitem}
 
@@ -52,12 +66,11 @@
 
 \maketitle
 
+\tableofcontents
+
 \chapter*{Streszczenie}
 \addcontentsline{toc}{chapter}{Streszczenie}
     Koty to jedne z najbardziej popularnych zwierzaków domowych. Nie bez powodu połowa społeczeństwa decyduje się na przygarnięcie tych futrzastych pociech. W tym artykule znajdziesz informacje na temat udomowienia kotów, ich podstawowych zachowań oraz porady odnośnie zdrowia i opieki nad kotem.
-
-
-\tableofcontents
 
 
 \chapter{Pierwsze udomowione koty}
@@ -69,12 +82,12 @@
 \chapter{Zdrowie i żywienie kota}
 \input{rozdzial3.tex}
 
-\newpage
-\input{bibliografia.tex}
-
 \chapter*{Wnioski}
 \addcontentsline{toc}{chapter}{Wnioski}
 \input{wnioski.tex}
+
+\newpage
+\input{bibliografia.tex}
 
 \end{document}
 
